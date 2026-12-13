@@ -1,6 +1,6 @@
 ### Hi, I'm Jingnan Zhang
 
-M.S. Computer Science student at the University of Chicago (High Performance Computing track, Dec. 2027), after an M.A. in Economics (econometrics) and 18 months as a quantitative researcher at a Chinese asset manager.
+M.S. Computer Science student at the University of Chicago (Artificial Intelligence specialization, Dec. 2027), after an M.A. in Economics (econometrics) and 18 months as a quantitative researcher at a Chinese asset manager.
 
 I work on **quantitative research** (derivatives pricing, factor and relative-value signals, portfolio risk) and the **data systems** behind it (Spark, Kafka, Hive, HBase, SQL, AWS).
 I am looking for **Summer 2027 internships** in quantitative research and data science / data engineering.
